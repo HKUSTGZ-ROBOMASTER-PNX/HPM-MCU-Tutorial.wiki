@@ -373,7 +373,7 @@ start_gui.exe
 * 下拉框中可看到自定义 board 与 app
 
 <img width="1004" height="188" alt="image" src="https://github.com/user-attachments/assets/df0bf9c5-4d0e-4691-87bc-ba547531fa21" />
-
+这里显示的是你自定义路径下的board文件夹和application文件夹的名称，可以根据需要自行修改文件夹名称。代码生成工具应该是通过两个CMake文件所在的路径识别的。
 点击生成工程后，打开 IDE 测试是否可以正常编译。
 <img width="1026" height="752" alt="image" src="https://github.com/user-attachments/assets/476faaa7-6ef2-40ce-b28d-0bab4e7062a9" />
 
