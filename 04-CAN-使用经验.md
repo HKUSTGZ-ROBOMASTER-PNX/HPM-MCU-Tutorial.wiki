@@ -459,8 +459,10 @@ void CAN_Manager::UpdateFeedback()
     mcan_read_rxfifo_mutiframe(HPM_MCAN3, 1, can3_rx1_buff, 8, &receive_num[3][1]);
 }
 ```
+ 
 建立 1 ms 周期任务，定期调用 `CAN_Manager::UpdateFeedback()`，上层逻辑在主循环或任务内读取 buffer 并按业务处理，例如将电机反馈帧分发到对应解析函数。
 当然，这里封装的不是特别好，不过基本上就是这个减少中断回调的思想。
+
 ---
 
 ### 参考资料
